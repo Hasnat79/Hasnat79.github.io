@@ -40,6 +40,7 @@ My broader research interests include **multimodal AI**, **NLP**, **continual le
 - *2025.05*: 🎓 Completed **M.S. in Computer Science** at Texas A&M University.
 - *2025.05*: 🔬 Started internship at **AIISC Lab, University of South Carolina**.
 - *2025.02*: 🎤 Poster Presentation at **WACV 2025** — *UALBench*.
+- *2026.10*: 🏆 **First Place Winner**, Smart Livestock Track, Precision & Digital Agriculture Hackathon, UIUC Center for Digital Agriculture.
 
 ---
 
